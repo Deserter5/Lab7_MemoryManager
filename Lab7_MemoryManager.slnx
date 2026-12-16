@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Lab7_MemoryManager/Lab7_MemoryManager.vcxproj" Id="69a65aeb-14b8-410a-a608-083ac2157812" />
+</Solution>
